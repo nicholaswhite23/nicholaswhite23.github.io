@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WITHNSOUND</title>
+  <meta name="description" content="WITHNSOUND audio plugins: SubFreak, Skyarp, and Lumarix.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#top">WITHNSOUND</a>
+    <nav class="nav" aria-label="Page">
+      <a href="#plugins">Plugins</a>
+      <a href="#install">Install</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="WITHNSOUND">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <h1 class="hero-wordmark" data-text="WITHNSOUND">WITHNSOUND</h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-lede">A wavetable synth, a tempo-synced arp, and a four-mode reverb.</p>
+        <ul class="hero-links">
+          <li><a href="#subfreak"><span>01</span> SubFreak</a></li>
+          <li><a href="#skyarp"><span>02</span> Skyarp</a></li>
+          <li><a href="#lumarix"><span>03</span> Lumarix</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="plugins" class="plugins">
+      <header class="section-head">
+        <h2>Plugins</h2>
+        <p>Free downloads for macOS and Windows. In your DAW they show up under the vendor name Javi.</p>
+      </header>
+
+      <article id="subfreak" class="plugin accent-subfreak">
+        <header class="plugin-head">
+          <span class="plugin-num" aria-hidden="true">01</span>
+          <h3>SubFreak</h3>
+          <p class="plugin-kicker">Instrument · v0.4.1</p>
+        </header>
+        <figure class="plugin-shot">
+          <img src="assets/subfreak.png" alt="SubFreak synth editor, with three wavetable oscillators, macros, and an on-screen keyboard." width="1600" height="1062">
+        </figure>
+        <div class="plugin-body">
+          <div class="plugin-copy">
+            <p class="plugin-lede">A wavetable synth. Both editions are instruments: put them on a MIDI track.</p>
+            <ul class="features">
+              <li>Three wavetable oscillators, plus a sub and noise</li>
+              <li>Full edition and a simpler SubFreak Lite</li>
+              <li>User presets, and drag-and-drop wavetable import</li>
+              <li>FX rack in the full edition; a shorter set of FX in Lite</li>
+            </ul>
+          </div>
+          <div class="plugin-cta">
+            <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
+            <div class="downloads">
+              <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-Installer.pkg">Mac · pkg</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-win64-vst3.zip">Windows · VST3</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-Lite-win64-vst3.zip">Windows Lite · VST3</a>
+            </div>
+            <p class="download-note">The Mac installer includes both SubFreak and SubFreak Lite.</p>
+          </div>
+        </div>
+      </article>
+
+      <article id="skyarp" class="plugin accent-skyarp">
+        <header class="plugin-head">
+          <span class="plugin-num" aria-hidden="true">02</span>
+          <h3>Skyarp</h3>
+          <p class="plugin-kicker">Arpeggiator · v0.1.0</p>
+        </header>
+        <figure class="plugin-shot">
+          <img src="assets/skyarp.png" alt="Skyarp arpeggiator editor, with mode and rate controls, a 32-step lane, and a keyboard." width="1600" height="1062">
+        </figure>
+        <div class="plugin-body">
+          <div class="plugin-copy">
+            <p class="plugin-lede">A tempo-synced arpeggiator made to drive SubFreak or any other instrument.</p>
+            <ul class="features">
+              <li>Modes including Up, Down, Up/Down, As Played, Random, and Chord, with 1–4 octaves</li>
+              <li>Rate synced to the host tempo, plus gate, swing, and latch</li>
+              <li>A 32-step lane for velocity, accent, tie, transpose, and ratchet</li>
+              <li>Factory patterns included</li>
+            </ul>
+          </div>
+          <div class="plugin-cta">
+            <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
+            <div class="downloads">
+              <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-Installer.pkg">Mac · pkg</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-win64-vst3.zip">Windows · VST3</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="lumarix" class="plugin accent-lumarix">
+        <header class="plugin-head">
+          <span class="plugin-num" aria-hidden="true">03</span>
+          <h3>Lumarix</h3>
+          <p class="plugin-kicker">Reverb · v0.1.1</p>
+        </header>
+        <figure class="plugin-shot">
+          <img src="assets/lumarix.png" alt="Lumarix reverb editor in Hall mode, with a purple aurora and lake reflection in the display window." width="1024" height="680">
+        </figure>
+        <div class="plugin-body">
+          <div class="plugin-copy">
+            <p class="plugin-lede">A reverb with four modes: Room, Plate, Spring and Hall. It is an audio effect: put it on a Return track (switch it to Send) or straight on a track (Insert).</p>
+            <ul class="features">
+              <li>Four modes: Room, Plate, Spring, and Hall</li>
+              <li>An aurora visual, with a different color for each mode</li>
+              <li>Send (100% wet, for Return tracks) or Insert</li>
+            </ul>
+          </div>
+          <div class="plugin-cta">
+            <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
+            <div class="downloads">
+              <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-Installer.pkg">Mac · pkg</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-win64-vst3.zip">Windows · VST3</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="install" class="install">
+      <header class="section-head">
+        <h2>Install</h2>
+        <p>The Mac installers are not notarized by Apple yet. Windows zips go in the common VST3 folder.</p>
+      </header>
+
+      <div class="install-grid">
+        <div class="install-card">
+          <h3>macOS</h3>
+          <ol>
+            <li>Download the <code>.pkg</code> and double-click it. The first time, macOS may say it was not opened. Click <strong>Done</strong>.</li>
+            <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll to Security, and click <strong>Open Anyway</strong> next to the blocked installer. Enter your password, then click <strong>Open Anyway</strong> again.</li>
+            <li>On macOS 14 Sonoma or older, you can instead Control-click the <code>.pkg</code> → Open → Open.</li>
+            <li>Click through the installer. It places the plug-ins in <code>/Library/Audio/Plug&#8209;Ins/VST3</code> and <code>/Library/Audio/Plug&#8209;Ins/Components</code>.</li>
+          </ol>
+        </div>
+        <div class="install-card">
+          <h3>Windows</h3>
+          <ol>
+            <li>Download the VST3 zip and unzip it.</li>
+            <li>Copy the <code>.vst3</code> bundle into <code>C:\Program Files\Common Files\VST3</code>.</li>
+            <li>Rescan plug-ins in your DAW.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="install-hosts">
+        <h3>In your DAW</h3>
+        <ul>
+          <li><strong>Ableton Live:</strong> Settings (Live 12) or Preferences (Live 11) → Plug&#8209;Ins. Turn on <strong>Use VST3 Plug-In System Folders</strong> (and <strong>Use Audio Units v2</strong> if you want the AU), then Rescan. The plugins are under <strong>Plug&#8209;Ins → VST3 → Javi</strong>.</li>
+          <li><strong>SubFreak</strong> goes on a MIDI track. No special MIDI routing is needed.</li>
+          <li><strong>Skyarp</strong> in Live: use the VST3, not the Audio Unit (Live cannot take MIDI out of an AU). Put Skyarp on its own MIDI track, put your instrument on a second MIDI track, set that track’s MIDI From to the Skyarp track, choose Skyarp in the box under it, and set Monitor to In. In Logic Pro, load Skyarp from a track’s MIDI FX slot (Audio Units → Javi → Skyarp).</li>
+          <li><strong>Lumarix</strong> is listed with audio effects. Drag it onto a Return track and click Send in the plug-in, or onto any audio or instrument track and leave it on Insert.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-wordmark">WITHNSOUND</p>
+    <p>Plugins appear in your DAW under Javi. All rights reserved.</p>
+  </footer>
+</body>
+</html>
