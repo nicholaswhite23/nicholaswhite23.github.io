@@ -49,6 +49,7 @@
   --violet: #b57cff;
   --blue: #6b8cff;
   --coral: #ff6b5c;
+  --gold: #e8b85a;
   --pad: 40px;
   --accent: var(--cyan);
 }
@@ -318,6 +319,7 @@ code {
 .plugin.accent-subfreak { --plugin-accent: var(--blue); }
 .plugin.accent-skyarp { --plugin-accent: var(--coral); }
 .plugin.accent-lumarix { --plugin-accent: var(--violet); }
+.plugin.accent-halo { --plugin-accent: var(--gold); }
 
 .plugin-head {
   display: grid;

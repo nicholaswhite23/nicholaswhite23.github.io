@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>WITHNSOUND</title>
-  <meta name="description" content="WITHNSOUND audio plugins: SubFreak, Skyarp, and Lumarix.">
+  <meta name="description" content="WITHNSOUND audio plugins: SubFreak, Skyarp, Lumarix, and Halo.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,11 +25,12 @@
       <div class="hero-inner">
         <h1 class="hero-wordmark" data-text="WITHNSOUND">WITHNSOUND</h1>
         <div class="hero-rule" aria-hidden="true"></div>
-        <p class="hero-lede">A wavetable synth, a tempo-synced arp, and a four-mode reverb.</p>
+        <p class="hero-lede">A wavetable synth, a tempo-synced arp, a four-mode reverb, and real-time pitch correction.</p>
         <ul class="hero-links">
           <li><a href="#subfreak"><span>01</span> SubFreak</a></li>
           <li><a href="#skyarp"><span>02</span> Skyarp</a></li>
           <li><a href="#lumarix"><span>03</span> Lumarix</a></li>
+          <li><a href="#halo"><span>04</span> Halo</a></li>
         </ul>
       </div>
     </section>
@@ -127,6 +128,35 @@
           </div>
         </div>
       </article>
+      <article id="halo" class="plugin accent-halo">
+        <header class="plugin-head">
+          <span class="plugin-num" aria-hidden="true">04</span>
+          <h3>Halo</h3>
+          <p class="plugin-kicker">Pitch correction · v0.1.0</p>
+        </header>
+        <figure class="plugin-shot">
+          <img src="assets/halo.jpg" alt="Halo pitch-correction editor, with key and scale cards, a gold pitch graph, a Retune Speed slider, and Humanize, Formant, and Mix knobs." width="1024" height="680" loading="lazy">
+        </figure>
+        <div class="plugin-body">
+          <div class="plugin-copy">
+            <p class="plugin-lede">Real-time pitch correction for a single voice. It is an audio effect: put it on a vocal track, before reverb and delay.</p>
+            <ul class="features">
+              <li>Key and scale: Major, Minor, Chromatic, Pentatonic, Dorian, or Custom</li>
+              <li>Retune Speed, from a natural glide to a hard, stepped snap</li>
+              <li>Humanize keeps some of the singer&rsquo;s own vibrato</li>
+              <li>Formant control, plus Mix and factory and user presets</li>
+            </ul>
+          </div>
+          <div class="plugin-cta">
+            <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3.</p>
+            <div class="downloads">
+              <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/halo-v0.1.0/Halo-Installer.pkg">Mac · pkg</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/halo-v0.1.0/Halo-win64-vst3.zip">Windows · VST3</a>
+            </div>
+            <p class="download-note">About 34 ms of latency, which your DAW compensates for automatically.</p>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section id="install" class="install">
@@ -162,6 +192,7 @@
           <li><strong>SubFreak</strong> goes on a MIDI track. No special MIDI routing is needed.</li>
           <li><strong>Skyarp</strong> in Live: use the VST3, not the Audio Unit (Live cannot take MIDI out of an AU). Put Skyarp on its own MIDI track, put your instrument on a second MIDI track, set that track’s MIDI From to the Skyarp track, choose Skyarp in the box under it, and set Monitor to In. In Logic Pro, load Skyarp from a track’s MIDI FX slot (Audio Units → Javi → Skyarp).</li>
           <li><strong>Lumarix</strong> is listed with audio effects. Drag it onto a Return track and click Send in the plug-in, or onto any audio or instrument track and leave it on Insert.</li>
+          <li><strong>Halo</strong> is listed with audio effects. Drag it onto a vocal track, set the Key and Scale to the song, and choose a Retune Speed.</li>
         </ul>
       </div>
     </section>
