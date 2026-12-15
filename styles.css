@@ -124,13 +124,15 @@ code {
 }
 
 .wordmark {
-  font-family: "Big Shoulders Display", sans-serif;
-  font-weight: 900;
-  font-size: 22px;
-  letter-spacing: 0.04em;
+  display: block;
+  line-height: 0;
   text-decoration: none;
-  color: var(--text);
-  line-height: 1;
+}
+
+.wordmark img {
+  display: block;
+  height: 42px;
+  width: auto;
 }
 
 .nav {
@@ -180,47 +182,16 @@ code {
   padding: 108px var(--pad) 48px;
 }
 
-.hero-wordmark {
+.hero-logo {
   position: relative;
   margin: 0;
-  font-family: "Big Shoulders Display", sans-serif;
-  font-weight: 900;
-  font-size: calc((100vw - (2 * var(--pad))) / 4.98);
-  line-height: 0.8;
-  letter-spacing: 0;
-  text-align: center;
-  white-space: nowrap;
-  color: var(--text);
-  text-transform: uppercase;
+  line-height: 0;
 }
 
-.hero-wordmark::before,
-.hero-wordmark::after {
-  content: attr(data-text);
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  text-align: center;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
-.hero-wordmark::before {
-  color: var(--cyan);
-  transform: translate(-2px, 1px);
-  opacity: 0.3;
-  mix-blend-mode: screen;
-}
-
-.hero-wordmark::after {
-  color: var(--violet);
-  clip-path: inset(45% 0 50% 0);
-  transform: translate(4px, 0);
-  opacity: 0.95;
+.hero-logo img {
+  display: block;
+  width: clamp(280px, 52vw, 780px);
+  height: auto;
 }
 
 .hero-rule {
@@ -530,18 +501,20 @@ code {
   border-top: 1px solid var(--line-strong);
   padding: 36px var(--pad) 48px;
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 16px;
 }
 
 .footer-wordmark {
   margin: 0;
-  font-family: "Big Shoulders Display", sans-serif;
-  font-weight: 900;
-  font-size: 22px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  line-height: 0;
+}
+
+.footer-wordmark img {
+  display: block;
+  height: 48px;
+  width: auto;
 }
 
 .site-footer p:last-child {
@@ -616,8 +589,12 @@ code {
     padding: 0 16px;
   }
 
-  .wordmark {
-    font-size: 18px;
+  .wordmark img {
+    height: 36px;
+  }
+
+  .footer-wordmark img {
+    height: 44px;
   }
 
   .nav {
@@ -673,9 +650,4 @@ code {
     scroll-behavior: auto;
   }
 
-  .hero-wordmark::before,
-  .hero-wordmark::after {
-    transform: none;
-    opacity: 0;
-  }
 }
