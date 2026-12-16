@@ -164,7 +164,7 @@
     <section id="install" class="install">
       <header class="section-head">
         <h2>Install</h2>
-        <p>The Mac installers are not notarized by Apple yet. Windows zips go in the common VST3 folder.</p>
+        <p>The Mac installers are not notarized by Apple yet. On Windows, one installer puts every plugin in the common VST3 folder.</p>
       </header>
 
       <div class="install-grid">
@@ -179,11 +179,16 @@
         </div>
         <div class="install-card">
           <h3>Windows</h3>
+          <div class="downloads" style="margin-bottom: 20px;">
+            <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installer-v1.0.0/WITHNSOUND-Windows-Installer.exe">Windows installer</a>
+          </div>
           <ol>
-            <li>Download the VST3 zip and unzip it.</li>
-            <li>Copy the <code>.vst3</code> bundle into <code>C:\Program Files\Common Files\VST3</code>.</li>
+            <li>Download the Windows installer and double-click it. It installs SubFreak, SubFreak Lite, Skyarp, Lumarix, and Halo.</li>
+            <li>It is not code-signed yet, so Windows may say <strong>Windows protected your PC</strong>. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+            <li>Click <strong>Install</strong>. It puts the plug-ins in <code>C:\Program Files\Common Files\VST3</code>.</li>
             <li>Rescan plug-ins in your DAW.</li>
           </ol>
+          <p class="download-note">Want just one plugin? Use its Windows · VST3 zip above, unzip it, and copy the <code>.vst3</code> bundle into <code>C:\Program Files\Common Files\VST3</code>.</p>
         </div>
       </div>
 
