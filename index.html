@@ -42,6 +42,13 @@
         <h2>Plugins</h2>
         <p>Free downloads for macOS and Windows. In your DAW they show up under the vendor name Javi.</p>
       </header>
+      <div class="windows-all">
+        <a class="windows-all-btn" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installer-v1.0.0/WITHNSOUND-Windows-Installer.exe">
+          <span class="windows-all-title">Download for Windows</span>
+          <span class="windows-all-sub">All five plugins in one installer</span>
+          <span class="windows-all-arrow" aria-hidden="true">&darr;</span>
+        </a>
+      </div>
 
       <article id="subfreak" class="plugin accent-subfreak">
         <header class="plugin-head">
@@ -66,8 +73,8 @@
             <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
             <div class="downloads">
               <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-Installer.pkg">Mac · pkg</a>
-              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-win64-vst3.zip">Windows · VST3</a>
-              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/subfreak-v0.4.1/SubFreak-Lite-win64-vst3.zip">Windows Lite · VST3</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installers-v1.0.1/SubFreak-Windows-Installer.exe">Windows installer</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installers-v1.0.1/SubFreak-Lite-Windows-Installer.exe">Windows installer (Lite)</a>
             </div>
             <p class="download-note">The Mac installer includes both SubFreak and SubFreak Lite.</p>
           </div>
@@ -97,7 +104,7 @@
             <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
             <div class="downloads">
               <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-Installer.pkg">Mac · pkg</a>
-              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/skyarp-v0.1.0/Skyarp-win64-vst3.zip">Windows · VST3</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installers-v1.0.1/Skyarp-Windows-Installer.exe">Windows installer</a>
             </div>
           </div>
         </div>
@@ -125,7 +132,7 @@
             <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3. Also available as CLAP on Linux.</p>
             <div class="downloads">
               <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-Installer.pkg">Mac · pkg</a>
-              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/lumarix-v0.1.1/Lumarix-win64-vst3.zip">Windows · VST3</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installers-v1.0.1/Lumarix-Windows-Installer.exe">Windows installer</a>
             </div>
           </div>
         </div>
@@ -153,7 +160,7 @@
             <p class="formats">macOS: VST3 and Audio Unit (Apple Silicon and Intel). Windows: VST3.</p>
             <div class="downloads">
               <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/halo-v0.1.1/Halo-Installer.pkg">Mac · pkg</a>
-              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/halo-v0.1.1/Halo-win64-vst3.zip">Windows · VST3</a>
+              <a class="btn btn-secondary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installers-v1.0.1/Halo-Windows-Installer.exe">Windows installer</a>
             </div>
             <p class="download-note">About 34 ms of latency, which your DAW compensates for automatically.</p>
           </div>
@@ -164,7 +171,7 @@
     <section id="install" class="install">
       <header class="section-head">
         <h2>Install</h2>
-        <p>The Mac installers are not notarized by Apple yet. On Windows, one installer puts every plugin in the common VST3 folder.</p>
+        <p>The Mac installers are not notarized by Apple yet. Windows installers put the plugins in the common VST3 folder for you.</p>
       </header>
 
       <div class="install-grid">
@@ -179,16 +186,14 @@
         </div>
         <div class="install-card">
           <h3>Windows</h3>
-          <div class="downloads" style="margin-bottom: 20px;">
-            <a class="btn btn-primary" href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installer-v1.0.0/WITHNSOUND-Windows-Installer.exe">Windows installer</a>
-          </div>
           <ol>
-            <li>Download the Windows installer and double-click it. It installs SubFreak, SubFreak Lite, Skyarp, Lumarix, and Halo.</li>
-            <li>It is not code-signed yet, so Windows may say <strong>Windows protected your PC</strong>. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+            <li>Download an installer: the <a href="https://github.com/nicholaswhite23/javi-plugins-downloads/releases/download/windows-installer-v1.0.0/WITHNSOUND-Windows-Installer.exe">all-in-one installer</a>, or the Windows installer for a single plugin.</li>
+            <li>Double-click the downloaded <code>.exe</code>.</li>
             <li>Click <strong>Install</strong>. It puts the plug-ins in <code>C:\Program Files\Common Files\VST3</code>.</li>
             <li>Rescan plug-ins in your DAW.</li>
           </ol>
-          <p class="download-note">Want just one plugin? Use its Windows · VST3 zip above, unzip it, and copy the <code>.vst3</code> bundle into <code>C:\Program Files\Common Files\VST3</code>.</p>
+          <p class="download-note">The Windows installers are not code-signed yet. If Windows says <strong>Windows protected your PC</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+          <p class="download-note">If Windows Security removes the installer or a plugin, open Windows Security, go to <strong>Virus &amp; threat protection → Protection history</strong>, select the item, and choose <strong>Allow on device</strong>. Then download and run the installer again.</p>
         </div>
       </div>
 
